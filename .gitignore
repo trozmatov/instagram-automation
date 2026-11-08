@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+.netlify/
+
+# Environment variables
+.env
+.env*.local
+
+# Test outputs
+output/
+*.jpg
+*.jpeg
+*.png
+!fonts/*.png
+
+# OS metadata
+.DS_Store
+Thumbs.db
